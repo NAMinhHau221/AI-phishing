@@ -1,0 +1,93 @@
+[
+  {
+    "timestamp": "2026-05-14T20:44:24.406723",
+    "status": "error: No module named 'aiurl'",
+    "new_phishing": 276,
+    "new_legit": 292,
+    "deployed": false,
+    "old_metrics": {
+      "f1": 0.0,
+      "roc_auc": 0.0
+    },
+    "new_metrics": {},
+    "duration_seconds": 168.6
+  },
+  {
+    "timestamp": "2026-05-14T20:52:34.800841",
+    "status": "error: 'is_free_platform'",
+    "new_phishing": 0,
+    "new_legit": 1,
+    "deployed": false,
+    "old_metrics": {
+      "f1": 0.0,
+      "roc_auc": 0.0
+    },
+    "new_metrics": {},
+    "duration_seconds": 75.1
+  },
+  {
+    "timestamp": "2026-05-14T20:59:52.942840",
+    "status": "error: 'is_free_platform'",
+    "new_phishing": 0,
+    "new_legit": 0,
+    "deployed": false,
+    "old_metrics": {
+      "f1": 0.0,
+      "roc_auc": 0.0
+    },
+    "new_metrics": {},
+    "duration_seconds": 72.5
+  },
+  {
+    "timestamp": "2026-05-14T21:16:29.046365",
+    "status": "completed",
+    "new_phishing": 0,
+    "new_legit": 0,
+    "deployed": true,
+    "old_metrics": {
+      "auc": 0.9363146635506893,
+      "f1": 0.8608045567817729,
+      "recall": 0.8520084566596194,
+      "precision": 0.8697841726618705,
+      "accuracy": 0.8622026431718062,
+      "fpr": 0.12759957701797672,
+      "fnr": 0.14799154334038056,
+      "threshold": 0.47000000000000025,
+      "tp": 2418,
+      "fp": 362,
+      "tn": 2475,
+      "fn": 420,
+      "cv_auc": 0.9369356299350438,
+      "cv_f1": 0.8620303768994585,
+      "cv_acc": 0.8616239191810962,
+      "cv_fnr": 0.1358715341618404,
+      "cv_fpr": 0.14088105726872246,
+      "t_safe": 0.5,
+      "t_danger": 0.61,
+      "n_features": 51
+    },
+    "new_metrics": {
+      "auc": 0.93974175035868,
+      "f1": 0.8536585365853658,
+      "recall": 0.8536585365853658,
+      "precision": 0.8536585365853658,
+      "accuracy": 0.8695652173913043,
+      "fpr": 0.11764705882352941,
+      "fnr": 0.14634146341463414,
+      "threshold": 0.6000000000000003,
+      "tp": 35,
+      "fp": 6,
+      "tn": 45,
+      "fn": 6,
+      "cv_auc": 0.9363599408721359,
+      "cv_f1": 0.8560235291659145,
+      "cv_acc": 0.8715660866345798,
+      "cv_fnr": 0.14545454545454545,
+      "cv_fpr": 0.11439024390243901,
+      "t_safe": 0.35,
+      "t_danger": 0.48,
+      "n_features": 49
+    },
+    "duration_seconds": 77.2
+  }
+]

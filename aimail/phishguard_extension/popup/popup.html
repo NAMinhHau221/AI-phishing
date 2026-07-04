@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhishGuard</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    width: 340px;
+    font-family: 'DM Sans', sans-serif;
+    background: #0f1117;
+    color: #e8eaf0;
+    font-size: 13px;
+  }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, #1a1f2e 0%, #141820 100%);
+    padding: 16px 18px 14px;
+    border-bottom: 1px solid #1e2536;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .logo {
+    width: 32px; height: 32px;
+    background: linear-gradient(135deg, #3b82f6, #6366f1);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 17px;
+  }
+  .header-text h1 {
+    font-size: 15px; font-weight: 600;
+    color: #f1f3f9; letter-spacing: -0.2px;
+  }
+  .header-text p {
+    font-size: 11px; color: #6b7280; margin-top: 1px;
+  }
+  .status-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    margin-left: auto; flex-shrink: 0;
+  }
+  .status-dot.online  { background: #22c55e; box-shadow: 0 0 6px #22c55e88; }
+  .status-dot.offline { background: #6b7280; }
+
+  /* Scan button */
+  .scan-section {
+    padding: 14px 18px 10px;
+    border-bottom: 1px solid #1e2536;
+  }
+  .scan-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    transition: opacity .15s, transform .1s;
+    letter-spacing: 0.1px;
+  }
+  .scan-btn:hover   { opacity: .92; }
+  .scan-btn:active  { transform: scale(.98); }
+  .scan-btn:disabled { opacity: .5; cursor: not-allowed; }
+
+  /* Result card */
+  .result-card {
+    margin: 12px 18px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #1e2536;
+    display: none;
+  }
+  .result-card.visible { display: block; }
+  .result-header {
+    padding: 12px 14px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .result-icon { font-size: 22px; flex-shrink: 0; }
+  .result-label {
+    font-size: 15px; font-weight: 600;
+  }
+  .result-conf {
+    font-size: 11px; opacity: .75; margin-top: 2px;
+  }
+  .result-bars {
+    padding: 0 14px 12px;
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .bar-row { display: flex; align-items: center; gap: 8px; }
+  .bar-label { font-size: 11px; color: #9ca3af; width: 60px; flex-shrink: 0; }
+  .bar-track {
+    flex: 1; height: 5px; background: #1e2536;
+    border-radius: 99px; overflow: hidden;
+  }
+  .bar-fill { height: 100%; border-radius: 99px; transition: width .4s ease; }
+  .bar-val { font-size: 11px; color: #6b7280; width: 34px; text-align: right; }
+
+  .result-reasons {
+    padding: 8px 14px 12px;
+    border-top: 1px solid #1e2536;
+    display: flex; flex-wrap: wrap; gap: 5px;
+  }
+  .reason-tag {
+    font-size: 11px;
+    border-radius: 5px;
+    padding: 2px 8px;
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* risk colors */
+  .risk-low    .result-header { background: #052e16; }
+  .risk-low    .result-label  { color: #4ade80; }
+  .risk-low    .reason-tag    { background: #052e1688; color: #4ade80; }
+  .risk-medium .result-header { background: #1c1a08; }
+  .risk-medium .result-label  { color: #fbbf24; }
+  .risk-medium .reason-tag    { background: #1c1a0888; color: #fbbf24; }
+  .risk-high   .result-header { background: #1f0909; }
+  .risk-high   .result-label  { color: #f87171; }
+  .risk-high   .reason-tag    { background: #1f090988; color: #f87171; }
+
+  /* History */
+  .section-title {
+    font-size: 11px; font-weight: 600;
+    color: #4b5563; text-transform: uppercase; letter-spacing: .8px;
+    padding: 14px 18px 8px;
+  }
+  .history-list { padding: 0 18px 6px; }
+  .history-item {
+    display: flex; align-items: center; gap: 8px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    margin-bottom: 4px;
+    background: #141820;
+    border: 1px solid #1e2536;
+    cursor: default;
+    transition: background .1s;
+  }
+  .history-item:hover { background: #1a1f2e; }
+  .hist-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+  .hist-subj { flex: 1; font-size: 12px; color: #d1d5db; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hist-badge {
+    font-size: 10px; border-radius: 4px;
+    padding: 1px 6px; flex-shrink: 0;
+    font-weight: 500;
+  }
+  .hist-time { font-size: 10px; color: #4b5563; flex-shrink: 0; }
+
+  .empty-history {
+    text-align: center; color: #374151;
+    font-size: 12px; padding: 14px 0;
+    font-style: italic;
+  }
+
+  /* Server offline */
+  .offline-msg {
+    margin: 12px 18px;
+    background: #141820; border: 1px solid #1e2536;
+    border-radius: 8px; padding: 12px 14px;
+    display: none;
+  }
+  .offline-msg.visible { display: block; }
+  .offline-msg p { font-size: 12px; color: #6b7280; line-height: 1.5; }
+  .offline-msg code {
+    font-family: 'DM Mono', monospace;
+    background: #1e2536; border-radius: 4px;
+    padding: 1px 5px; font-size: 11px; color: #93c5fd;
+  }
+
+  .footer {
+    padding: 10px 18px;
+    border-top: 1px solid #1e2536;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .footer span { font-size: 10px; color: #374151; }
+  .clear-btn {
+    font-size: 10px; color: #4b5563;
+    background: none; border: none; cursor: pointer;
+    padding: 2px 6px; border-radius: 4px;
+  }
+  .clear-btn:hover { color: #9ca3af; }
+
+  .spinner {
+    display: inline-block; width: 13px; height: 13px;
+    border: 2px solid rgba(255,255,255,.3);
+    border-top-color: #fff; border-radius: 50%;
+    animation: spin .6s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">🛡</div>
+  <div class="header-text">
+    <h1>PhishGuard</h1>
+    <p>Email Phishing Detector</p>
+  </div>
+  <div class="status-dot offline" id="statusDot"></div>
+</div>
+
+<div class="scan-section">
+  <button class="scan-btn" id="scanBtn">
+    <span>⚡</span> Quét email đang xem
+  </button>
+</div>
+
+<div class="result-card" id="resultCard">
+  <div class="result-header">
+    <div class="result-icon" id="resIcon">?</div>
+    <div>
+      <div class="result-label" id="resLabel">—</div>
+      <div class="result-conf" id="resConf">—</div>
+    </div>
+  </div>
+  <div class="result-bars">
+    <div class="bar-row">
+      <span class="bar-label">An toàn</span>
+      <div class="bar-track"><div class="bar-fill" id="barHam" style="background:#22c55e;width:0%"></div></div>
+      <span class="bar-val" id="valHam">0%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Spam</span>
+      <div class="bar-track"><div class="bar-fill" id="barSpam" style="background:#f59e0b;width:0%"></div></div>
+      <span class="bar-val" id="valSpam">0%</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Phishing</span>
+      <div class="bar-track"><div class="bar-fill" id="barPhish" style="background:#ef4444;width:0%"></div></div>
+      <span class="bar-val" id="valPhish">0%</span>
+    </div>
+  </div>
+  <div class="result-reasons" id="resReasons"></div>
+</div>
+
+<div class="offline-msg" id="offlineMsg">
+  <p>Server AI chưa chạy. Mở terminal và chạy:</p>
+  <p style="margin-top:6px"><code>cd D:\aimail</code></p>
+  <p style="margin-top:3px"><code>python api_server.py</code></p>
+</div>
+
+<div class="section-title">Lịch sử quét</div>
+<div class="history-list" id="historyList">
+  <div class="empty-history">Chưa có email nào được quét</div>
+</div>
+
+<div class="footer">
+  <span id="footerStatus">Chưa kết nối server</span>
+  <button class="clear-btn" id="clearBtn">Xóa lịch sử</button>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

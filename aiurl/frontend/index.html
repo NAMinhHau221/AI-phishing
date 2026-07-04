@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VAMDC — Kiểm tra URL lừa đảo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-bold-rounded/css/uicons-bold-rounded.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/2.6.0/uicons-solid-rounded/css/uicons-solid-rounded.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-logo" onclick="showPage('home')">
+        <img src="icon128.png" alt="VAMDC Logo" class="logo-img" />
+        <span class="logo-text">VAMDC</span>
+      </div>
+      <div class="nav-links">
+        <button
+          class="nav-link active"
+          id="nav-home"
+          onclick="showPage('home')"
+        >
+          Kiểm tra URL
+        </button>
+        <button class="nav-link" id="nav-feed" onclick="showPage('feed')">
+          Feed
+        </button>
+        <button class="nav-link" id="nav-stats" onclick="showPage('stats')">
+          Thống kê
+        </button>
+        <button class="nav-link" id="nav-filter" onclick="showPage('filter')">
+          <i class="fi fi-rr-settings"></i> Whitelist / Blacklist
+        </button>
+        <button
+          class="nav-link nav-game-btn"
+          id="nav-game"
+          onclick="showPage('game')"
+        >
+          <i class="fi fi-rr-gamepad"></i> Chill Game
+        </button>
+        <button class="theme-btn" id="theme-btn">
+          <i class="fi fi-rr-moon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HOME -->
+    <div class="page active" id="page-home">
+      <section class="hero">
+        <div class="hero-tag">
+          <span class="live-dot"></span> AI Phishing Detection
+        </div>
+        <h1 class="hero-title">
+          Link này có <span>đáng tin</span><br />không vậy?
+          <i class="fi fi-rr-thinking"></i>
+        </h1>
+        <p class="hero-sub">
+          Paste link vào đây, AI sẽ check ngay xem có phải lừa đảo không — không
+          cần đăng ký, hoàn toàn miễn phí. Độ chính xác <strong>86%</strong>.
+        </p>
+        <div class="search-wrap">
+          <div class="search-box">
+            <span style="color: var(--text3); font-size: 17px; flex-shrink: 0"
+              ><i class="fi fi-rr-link"></i
+            ></span>
+            <input
+              type="text"
+              id="url-input"
+              placeholder="Dán link vào đây đi bạn ơi..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button class="btn-check" id="btn-check">Check ngay →</button>
+          </div>
+          <p class="search-hint">
+            Nhấn <kbd>Enter</kbd> để check · Miễn phí · Không cần đăng ký
+          </p>
+        </div>
+        <div class="err-box" id="err-box"></div>
+        <div class="loading" id="loading">
+          <div class="spin"></div>
+          <div class="load-steps">
+            <div class="load-step" id="ls1">○ Đang kết nối trang web...</div>
+            <div class="load-step" id="ls2">○ Phân tích nội dung trang...</div>
+            <div class="load-step" id="ls3">○ AI đang suy nghĩ...</div>
+            <div class="load-step" id="ls4">○ Tổng hợp kết quả...</div>
+          </div>
+        </div>
+      </section>
+
+      <div id="result-area">
+        <div class="result-card">
+          <!-- Verdict Banner -->
+          <div class="vbanner">
+            <div class="vleft">
+              <div class="vicon" id="ri"></div>
+              <div>
+                <div class="vmain" id="vm"></div>
+                <div class="vdesc" id="vd"></div>
+              </div>
+            </div>
+            <div class="vright">
+              <span class="cpill" id="cp"></span>
+            </div>
+          </div>
+
+          <!-- URL bar -->
+          <div class="url-bar">
+            <span class="url-proto" id="up"></span
+            ><span class="url-rest" id="ur"></span>
+          </div>
+
+          <!-- Google Safe Browsing Banner -->
+          <div id="gsb-banner" style="display: none"></div>
+
+          <!-- Tabs -->
+          <div class="rtabs">
+            <button class="rtab active" onclick="switchTab('overview', this)">
+              Tổng quan
+            </button>
+            <button class="rtab" onclick="switchTab('xai', this)">
+              Tại sao vậy? <i class="fi fi-rr-robot"></i>
+            </button>
+            <button class="rtab" onclick="switchTab('preview', this)">
+              Xem trước
+            </button>
+          </div>
+
+          <!-- Tab: Overview -->
+          <div class="tpane active" id="tab-overview">
+            <div class="verdict-big" id="verdict-big"></div>
+            <div class="model-grid">
+              <div class="model-card">
+                <div class="model-icon"><i class="fi fi-rr-tree"></i></div>
+                <div class="model-name">XGBoost</div>
+                <div class="model-verdict" id="mv-x">—</div>
+              </div>
+              <div class="model-card">
+                <div class="model-icon"><i class="fi fi-rr-brain"></i></div>
+                <div class="model-name">Deep Learning</div>
+                <div class="model-verdict" id="mv-m">—</div>
+              </div>
+              <div class="model-card model-main">
+                <div class="model-icon"><i class="fi fi-sr-bolt"></i></div>
+                <div class="model-name">Kết quả cuối</div>
+                <div class="model-verdict" id="mv-e">—</div>
+              </div>
+            </div>
+            <div class="feature-strip" id="feature-strip"></div>
+            <div
+              id="filter-cache-note"
+              style="display: none"
+              class="filter-cache-note"
+            ></div>
+          </div>
+
+          <!-- Tab: XAI (Gen Z friendly) -->
+          <div class="tpane" id="tab-xai">
+            <div class="xai-headline" id="xai-headline">
+              <i class="fi fi-rr-robot"></i> Đang tải...
+            </div>
+            <div id="xai-risk-section" style="display: none">
+              <div class="xai-section-title danger-title">
+                <i class="fi fi-sr-flag" style="color: #ef4444"></i> Những thứ
+                trông sus lắm
+              </div>
+              <div id="xai-rlist" class="xai-list"></div>
+            </div>
+            <div id="xai-safe-section" style="display: none">
+              <div class="xai-section-title safe-title">
+                <i class="fi fi-sr-check-circle" style="color: #22c55e"></i>
+                Những thứ trông ổn áp
+              </div>
+              <div id="xai-slist" class="xai-list"></div>
+            </div>
+            <div class="xai-empty" id="xai-empty" style="display: none">
+              Không có đủ thông tin để giải thích chi tiết.
+            </div>
+            <div class="xai-disclaimer">
+              <i class="fi fi-rr-bulb"></i> AI phân tích dựa trên hành vi thực
+              của trang web, không chỉ nhìn vào tên miền.
+            </div>
+          </div>
+
+          <!-- Tab: Preview -->
+          <div class="tpane" id="tab-preview">
+            <div class="prev-warn" id="prev-warn">
+              <i class="fi fi-sr-triangle-warning" style="color: #f59e0b"></i>
+              Trang này có thể là lừa đảo — chỉ xem thôi nhé, đừng nhập gì vào
+            </div>
+            <div class="prev-frame">
+              <!-- screenshot sẽ được inject vào đây bằng JS -->
+            </div>
+            <div class="prev-note">
+              ℹ️ Ảnh chụp màn hình trang web. Click ảnh để mở trang gốc.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEED PAGE -->
+    <div class="page" id="page-feed">
+      <div class="feed-page">
+        <!-- Header row -->
+        <div class="feed-top-bar">
+          <div class="feed-top-left">
+            <h1 class="page-title" style="margin: 0">Feed URL</h1>
+            <p class="page-sub" style="margin: 0">
+              Phishing &amp; an toàn · cập nhật tự động
+            </p>
+          </div>
+          <div class="feed-top-right">
+            <div class="feed-stats-mini">
+              <div class="fsm-item">
+                <span class="fsm-val" id="fs-tot">—</span
+                ><span class="fsm-lbl">phishing</span>
+              </div>
+              <div class="fsm-item">
+                <span class="fsm-val" id="fs-new">—</span
+                ><span class="fsm-lbl">an toàn</span>
+              </div>
+              <div class="fsm-item">
+                <span class="fsm-val" id="fs-upd">—</span
+                ><span class="fsm-lbl">ngày</span>
+              </div>
+            </div>
+            <button class="ref-btn" id="ref-btn" onclick="loadFeed()">
+              <span class="ricon"><i class="fi fi-rr-rotate-right"></i></span
+              ><span class="spin-sm"></span> Refresh
+            </button>
+          </div>
+        </div>
+
+        <!-- Split-screen: Phishing (left) | Safe (right) -->
+        <div class="feed-split">
+          <!-- LEFT: Daily Phishing panel -->
+          <div class="feed-panel feed-panel-danger">
+            <div class="fp-header">
+              <div class="fp-title-row">
+                <span class="fp-dot fp-dot-danger"></span>
+                <span class="fp-title"
+                  ><i class="fi fi-sr-siren-on" style="color: #ef4444"></i>
+                  Phishing hôm nay</span
+                >
+                <span class="fp-subtitle" id="daily-phishing-date"
+                  ><i class="fi fi-rr-calendar"></i> Daily · AI verified</span
+                >
+              </div>
+              <div class="fp-filters">
+                <span class="fp-count-badge">
+                  <span id="daily-phishing-count">—</span> URLs
+                </span>
+                <button
+                  class="fp-rebuild-btn"
+                  onclick="rebuildDailyFeed()"
+                  title="Rebuild feed hôm nay"
+                >
+                  <i class="fi fi-rr-rotate-right"></i>
+                </button>
+              </div>
+            </div>
+            <div id="daily-phishing-box">
+              <div class="daily-loading">
+                <div class="daily-loading-inner">
+                  <div class="spin" style="margin: 0 auto 8px"></div>
+                  <div style="color: var(--text2); font-size: 13px">
+                    Đang tải daily feed...
+                  </div>
+                  <div
+                    style="
+                      color: var(--text3);
+                      font-size: 11px;
+                      margin-top: 4px;
+                    "
+                  >
+                    Lần đầu có thể mất 30–60s
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Daily Safe/Legit panel -->
+          <div class="feed-panel feed-panel-safe">
+            <div class="fp-header fp-header-safe">
+              <div class="fp-title-row">
+                <span class="fp-dot fp-dot-safe"></span>
+                <span class="fp-title"
+                  ><i class="fi fi-sr-check-circle" style="color: #22c55e"></i>
+                  An toàn hôm nay</span
+                >
+                <span class="fp-subtitle" id="daily-legit-date"
+                  ><i class="fi fi-rr-calendar"></i> Tranco top-ranked</span
+                >
+              </div>
+              <div class="fp-filters">
+                <span class="fp-count-badge fp-count-safe">
+                  <span id="daily-legit-count">—</span> URLs
+                </span>
+              </div>
+            </div>
+            <div id="daily-legit-box">
+              <div class="daily-loading">
+                <div class="daily-loading-inner">
+                  <div class="spin" style="margin: 0 auto 8px"></div>
+                  <div style="color: var(--text2); font-size: 13px">
+                    Đang tải...
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /feed-split -->
+      </div>
+    </div>
+
+    <!-- STATS PAGE -->
+    <div class="page" id="page-stats">
+      <div class="stats-page">
+        <div class="page-header">
+          <h1 class="page-title">Thống kê hệ thống</h1>
+          <p class="page-sub">Hiệu suất model và thống kê tổng hợp</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card sc-acc">
+            <div class="sc-val">86%</div>
+            <div class="sc-lbl">Độ chính xác</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-val" id="st-wl">—</div>
+            <div class="sc-lbl">Whitelist</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-val" id="st-bl">—</div>
+            <div class="sc-lbl">Blacklist</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-val" id="st-feed">—</div>
+            <div class="sc-lbl">Feed URLs</div>
+          </div>
+          <div class="stat-card">
+            <div class="sc-val" id="st-gsb">—</div>
+            <div class="sc-lbl">Google Safe Browsing</div>
+          </div>
+        </div>
+        <div class="stats-detail">
+          <div class="sd-card">
+            <div class="sd-title">
+              <i class="fi fi-rr-robot"></i> Model Info
+            </div>
+            <div class="sd-row">
+              <span>Loại</span><span>Ensemble XGBoost + MLP</span>
+            </div>
+            <div class="sd-row">
+              <span>Features</span><span id="st-fc">—</span>
+            </div>
+            <div class="sd-row">
+              <span>SHAP</span><span id="st-shap">—</span>
+            </div>
+            <div class="sd-row">
+              <span>Threshold</span><span id="st-thr">—</span>
+            </div>
+          </div>
+          <div class="sd-card">
+            <div class="sd-title">
+              <i class="fi fi-rr-chart-histogram"></i> So sánh model
+            </div>
+            <table class="cmp-table">
+              <tr>
+                <td>Random</td>
+                <td>AUC 0.504</td>
+                <td class="cm-tag">floor</td>
+              </tr>
+              <tr>
+                <td>Logistic Regression</td>
+                <td>AUC 0.920</td>
+                <td class="cm-tag">baseline</td>
+              </tr>
+              <tr>
+                <td>XGBoost only</td>
+                <td>AUC 0.953</td>
+                <td class="cm-tag">strong</td>
+              </tr>
+              <tr class="cm-best">
+                <td>Ensemble XGB + MLP ←</td>
+                <td>AUC 0.956</td>
+                <td class="cm-tag cm-best-tag">best</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <button class="load-stats-btn" onclick="loadStats()">
+          <i class="fi fi-rr-rotate-right"></i> Tải thống kê
+        </button>
+      </div>
+    </div>
+
+    <!-- FILTER PAGE -->
+    <div class="page" id="page-filter">
+      <div class="filter-page">
+        <div class="page-header">
+          <h1 class="page-title">Whitelist &amp; Blacklist</h1>
+          <p class="page-sub">
+            Quản lý danh sách an toàn và cấm. URL trong blacklist sẽ bị cảnh báo
+            ngay lập tức.
+          </p>
+        </div>
+        <div class="fcheck-box">
+          <div class="fcheck-label">
+            <i class="fi fi-rr-search"></i> Kiểm tra URL trong danh sách
+          </div>
+          <div class="fcheck-row">
+            <input
+              type="text"
+              id="fcheck-input"
+              placeholder="Nhập URL để kiểm tra..."
+              class="fcheck-input"
+            />
+            <button class="fcheck-btn" onclick="quickFilterCheck()">
+              Kiểm tra
+            </button>
+          </div>
+          <div
+            id="fcheck-result"
+            class="fcheck-result"
+            style="display: none"
+          ></div>
+        </div>
+        <div class="ftab-bar">
+          <button
+            class="ftab-btn"
+            id="ftab-blacklist"
+            onclick="switchFilterTab('blacklist')"
+          >
+            <i class="fi fi-sr-ban"></i> Blacklist
+            <span class="ftab-count" id="bl-count">—</span>
+          </button>
+          <button
+            class="ftab-btn"
+            id="ftab-whitelist"
+            onclick="switchFilterTab('whitelist')"
+          >
+            <i class="fi fi-sr-check-circle" style="color: #22c55e"></i>
+            Whitelist <span class="ftab-count" id="wl-count">—</span>
+          </button>
+          <button
+            class="flist-reload-btn"
+            id="filter-reload-btn"
+            onclick="reloadFilter()"
+          >
+            <i class="fi fi-rr-rotate-right"></i> Reload từ Excel
+          </button>
+        </div>
+        <div class="ftab-pane active" id="fpane-blacklist">
+          <div class="flist-add">
+            <input
+              type="text"
+              id="bl-input"
+              placeholder="URL hoặc domain (vd: evil.com)"
+              class="flist-add-input"
+            />
+            <input
+              type="text"
+              id="bl-note"
+              placeholder="Ghi chú (tuỳ chọn)"
+              class="flist-add-note"
+            />
+            <button
+              class="flist-add-btn bl-btn"
+              id="bl-add-btn"
+              onclick="addFilter('blacklist')"
+            >
+              + Thêm Blacklist
+            </button>
+          </div>
+          <div class="filter-ai-hint">
+            <i class="fi fi-rr-robot"></i> URL sẽ được AI xác minh — chỉ thêm
+            nếu AI xác nhận là
+            <b>phishing</b>
+          </div>
+          <div id="bl-msg" class="filter-msg"></div>
+          <div class="flist-box" id="bl-list">
+            <div class="flist-loading">Đang tải...</div>
+          </div>
+        </div>
+        <div class="ftab-pane" id="fpane-whitelist">
+          <div class="flist-add">
+            <input
+              type="text"
+              id="wl-input"
+              placeholder="URL hoặc domain (vd: google.com)"
+              class="flist-add-input"
+            />
+            <input
+              type="text"
+              id="wl-note"
+              placeholder="Ghi chú (tuỳ chọn)"
+              class="flist-add-note"
+            />
+            <button
+              class="flist-add-btn wl-btn"
+              id="wl-add-btn"
+              onclick="addFilter('whitelist')"
+            >
+              + Thêm Whitelist
+            </button>
+          </div>
+          <div class="filter-ai-hint">
+            <i class="fi fi-rr-robot"></i> URL sẽ được AI xác minh — chỉ thêm
+            nếu AI xác nhận là
+            <b>an toàn</b>
+          </div>
+          <div id="wl-msg" class="filter-msg"></div>
+          <div class="flist-box" id="wl-list">
+            <div class="flist-loading">Đang tải...</div>
+          </div>
+        </div>
+        <p style="margin-top: 16px; font-size: 11px; color: var(--text3)">
+          Dữ liệu lưu tại <code>data/filters/filter_list.json</code>. Blacklist
+          từ feed tự động cũng hiện ở đây.
+        </p>
+      </div>
+    </div>
+
+    <!-- GAME PAGE -->
+    <div class="page" id="page-game">
+      <div class="game-page">
+        <div class="game-page-inner">
+          <div class="game-hero-tag">
+            <span class="live-dot"></span> Phishing Quiz Game
+          </div>
+          <h1 class="game-page-title">
+            Chill Game <i class="fi fi-rr-gamepad"></i>
+          </h1>
+          <p class="game-page-sub">
+            Thử thách nhận biết phishing — cùng bạn bè, tính điểm theo tốc độ
+            trả lời!
+          </p>
+          <div class="game-features">
+            <div class="gf-item">
+              <i class="fi fi-rr-users"></i>
+              <span>Chơi nhiều người</span>
+            </div>
+            <div class="gf-item">
+              <i class="fi fi-rr-time-fast"></i>
+              <span>Tính điểm theo tốc độ</span>
+            </div>
+            <div class="gf-item">
+              <i class="fi fi-rr-trophy"></i>
+              <span>Bảng xếp hạng trực tiếp</span>
+            </div>
+          </div>
+          <a
+            class="game-launch-btn"
+            href="http://localhost:3000"
+            target="_blank"
+          >
+            <i class="fi fi-rr-rocket-lunch"></i> Vào Game ngay!
+          </a>
+          <p class="game-note">
+            <i class="fi fi-rr-info"></i> Game chạy riêng tại
+            <code>localhost:3000</code> — cần bật server game trước nhé
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      switchFilterTab("blacklist");
+      async function quickFilterCheck() {
+        const input = document.getElementById("fcheck-input");
+        const result = document.getElementById("fcheck-result");
+        const url = input.value.trim();
+        if (!url) return;
+        result.style.display = "block";
+        result.className = "fcheck-result loading";
+        result.textContent = "Đang kiểm tra...";
+        try {
+          const res = await fetch(
+            `${API}/filter/check?url=${encodeURIComponent(url.startsWith("http") ? url : "https://" + url)}`,
+          );
+          const data = await res.json();
+          if (data.result === "WHITELIST") {
+            result.className = "fcheck-result fc-safe";
+            result.innerHTML = `<i class="fi fi-sr-check-circle" style="color:#22c55e"></i> <strong>WHITELIST</strong> — ${data.reason}`;
+          } else if (data.result === "BLACKLIST") {
+            result.className = "fcheck-result fc-danger";
+            result.innerHTML = `<i class="fi fi-sr-ban"></i> <strong>BLACKLIST</strong> — ${data.reason}`;
+          } else {
+            result.className = "fcheck-result fc-unknown";
+            result.innerHTML = `<i class="fi fi-rr-question"></i> <strong>Không có trong danh sách</strong> — Sẽ được phân tích bằng AI`;
+          }
+        } catch {
+          result.className = "fcheck-result fc-unknown";
+          result.textContent = "Không kết nối được API.";
+        }
+      }
+      document
+        .getElementById("fcheck-input")
+        .addEventListener("keydown", (e) => {
+          if (e.key === "Enter") quickFilterCheck();
+        });
+    </script>
+  </body>
+</html>

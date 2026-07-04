@@ -1,0 +1,239 @@
+2026-05-14 20:44:24,406 [INFO] ============================================================
+2026-05-14 20:44:24,406 [INFO] AUTO UPDATE bắt đầu: 2026-05-14 20:44:24
+2026-05-14 20:44:24,406 [INFO] ============================================================
+2026-05-14 20:44:24,406 [INFO] 
+[STEP 1] Thu thập URL mới...
+2026-05-14 20:44:24,406 [INFO]   [OpenPhish] Fetching...
+2026-05-14 20:44:26,115 [INFO]   [OpenPhish] Got 300 URLs
+2026-05-14 20:44:26,119 [INFO]   openphish: +300 phishing, +0 legit
+2026-05-14 20:44:26,120 [INFO]   [Tranco] Fetching top domains...
+2026-05-14 20:44:29,889 [INFO]   [Tranco] Got 500 URLs
+2026-05-14 20:44:29,891 [INFO]   tranco: +0 phishing, +500 legit
+2026-05-14 20:44:29,892 [INFO] 
+  Tổng URL mới: 800 (300 phishing, 500 legit)
+2026-05-14 20:44:29,892 [INFO] 
+[STEP 2] Crawl web features...
+2026-05-14 20:44:29,892 [INFO]   Crawling 300 phishing URLs...
+2026-05-14 20:44:32,405 [WARNING] Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-05-14 20:44:43,535 [INFO]     Crawled 50/300
+2026-05-14 20:44:48,572 [INFO]     Crawled 100/300
+2026-05-14 20:44:57,083 [INFO]     Crawled 150/300
+2026-05-14 20:45:05,604 [INFO]     Crawled 200/300
+2026-05-14 20:45:15,313 [INFO]     Crawled 250/300
+2026-05-14 20:45:24,914 [INFO]     Crawled 300/300
+2026-05-14 20:45:24,927 [INFO]   Crawled: 300 total, 276 alive (status=200)
+2026-05-14 20:45:24,929 [INFO]   Crawling 500 legit URLs...
+2026-05-14 20:45:32,748 [INFO]     Crawled 50/500
+2026-05-14 20:45:42,026 [INFO]     Crawled 100/500
+2026-05-14 20:45:44,618 [WARNING] Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-05-14 20:45:51,632 [INFO]     Crawled 150/500
+2026-05-14 20:46:01,442 [INFO]     Crawled 200/500
+2026-05-14 20:46:11,828 [WARNING] Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+2026-05-14 20:46:13,092 [INFO]     Crawled 250/500
+2026-05-14 20:46:23,880 [INFO]     Crawled 300/500
+2026-05-14 20:46:36,280 [INFO]     Crawled 350/500
+2026-05-14 20:46:53,108 [INFO]     Crawled 400/500
+2026-05-14 20:47:04,237 [INFO]     Crawled 450/500
+2026-05-14 20:47:12,952 [INFO]     Crawled 500/500
+2026-05-14 20:47:12,957 [INFO]   Crawled: 500 total, 292 alive (status=200)
+2026-05-14 20:47:12,964 [INFO]   Crawl thành công: 568 rows
+2026-05-14 20:47:12,964 [INFO] 
+[STEP 3] Merge data...
+2026-05-14 20:47:12,964 [INFO]   New dataset: 568 rows
+2026-05-14 20:47:12,976 [INFO]   Đã lưu: D:\bachphu_fix_updated\aiurl\data\web_features\web_features_raw.csv
+2026-05-14 20:47:12,976 [INFO] 
+[STEP 4] Retrain ensemble model...
+2026-05-14 20:47:12,977 [ERROR] UPDATE FAILED: No module named 'aiurl'
+Traceback (most recent call last):
+  File "D:\bachphu_fix_updated\aiurl\training\auto_updater.py", line 476, in run_update
+    new_metrics = retrain(str(RAW_DATA), temp_model_dir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\training\auto_updater.py", line 315, in retrain
+    from aiurl.train_v4 import main as train_main
+ModuleNotFoundError: No module named 'aiurl'
+2026-05-14 20:47:12,979 [INFO] 
+============================================================
+2026-05-14 20:47:12,979 [INFO] AUTO UPDATE kết thúc | Thời gian: 169s
+2026-05-14 20:47:12,980 [INFO] Status: error: No module named 'aiurl'
+2026-05-14 20:47:12,980 [INFO] ============================================================
+
+2026-05-14 20:52:34,800 [INFO] ============================================================
+2026-05-14 20:52:34,800 [INFO] AUTO UPDATE bắt đầu: 2026-05-14 20:52:34
+2026-05-14 20:52:34,800 [INFO] ============================================================
+2026-05-14 20:52:34,801 [INFO] 
+[STEP 1] Thu thập URL mới...
+2026-05-14 20:52:34,828 [INFO]   Existing URLs: 568
+2026-05-14 20:52:34,828 [INFO]   [OpenPhish] Fetching...
+2026-05-14 20:52:36,418 [INFO]   [OpenPhish] Got 300 URLs
+2026-05-14 20:52:36,420 [INFO]   openphish: +24 phishing, +0 legit
+2026-05-14 20:52:36,420 [INFO]   [Tranco] Fetching top domains...
+2026-05-14 20:52:40,025 [INFO]   [Tranco] Got 500 URLs
+2026-05-14 20:52:40,028 [INFO]   tranco: +0 phishing, +208 legit
+2026-05-14 20:52:40,028 [INFO] 
+  Tổng URL mới: 232 (24 phishing, 208 legit)
+2026-05-14 20:52:40,028 [INFO] 
+[STEP 2] Crawl web features...
+2026-05-14 20:52:40,028 [INFO]   Crawling 24 phishing URLs...
+2026-05-14 20:52:50,605 [INFO]   Crawled: 24 total, 0 alive (status=200)
+2026-05-14 20:52:50,606 [INFO]   Crawling 208 legit URLs...
+2026-05-14 20:52:55,105 [INFO]     Crawled 50/208
+2026-05-14 20:53:10,694 [INFO]     Crawled 100/208
+2026-05-14 20:53:29,512 [INFO]     Crawled 150/208
+2026-05-14 20:53:45,253 [INFO]     Crawled 200/208
+2026-05-14 20:53:48,179 [INFO]   Crawled: 208 total, 1 alive (status=200)
+2026-05-14 20:53:48,180 [INFO]   Crawl thành công: 1 rows
+2026-05-14 20:53:48,180 [INFO] 
+[STEP 3] Merge data...
+2026-05-14 20:53:48,199 [INFO]   Merged: 568 old + 1 new = 569
+2026-05-14 20:53:48,214 [INFO]   Đã lưu: D:\bachphu_fix_updated\aiurl\data\web_features\web_features_raw.csv
+2026-05-14 20:53:48,214 [INFO] 
+[STEP 4] Retrain ensemble model...
+2026-05-14 20:53:49,870 [ERROR] UPDATE FAILED: 'is_free_platform'
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\indexes\base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'is_free_platform'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\bachphu_fix_updated\aiurl\training\auto_updater.py", line 476, in run_update
+    new_metrics = retrain(str(RAW_DATA), temp_model_dir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\training\auto_updater.py", line 316, in retrain
+    _, metrics = train_main(data_path, output_dir)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\train_v4.py", line 1010, in main
+    sw = compute_weights(df_raw, df_feat)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\train_v4.py", line 750, in compute_weights
+    (df_feat["is_free_platform"] == 0)
+     ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\indexes\base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'is_free_platform'
+2026-05-14 20:53:49,942 [INFO] 
+============================================================
+2026-05-14 20:53:49,942 [INFO] AUTO UPDATE kết thúc | Thời gian: 75s
+2026-05-14 20:53:49,942 [INFO] Status: error: 'is_free_platform'
+2026-05-14 20:53:49,942 [INFO] ============================================================
+
+2026-05-14 20:59:52,942 [INFO] ============================================================
+2026-05-14 20:59:52,942 [INFO] AUTO UPDATE bắt đầu: 2026-05-14 20:59:52
+2026-05-14 20:59:52,943 [INFO] ============================================================
+2026-05-14 20:59:52,943 [INFO] 
+[STEP 1] Thu thập URL mới...
+2026-05-14 20:59:52,950 [INFO]   Existing URLs: 569
+2026-05-14 20:59:52,950 [INFO]   [OpenPhish] Fetching...
+2026-05-14 20:59:54,458 [INFO]   [OpenPhish] Got 300 URLs
+2026-05-14 20:59:54,463 [INFO]   openphish: +24 phishing, +0 legit
+2026-05-14 20:59:54,464 [INFO]   [Tranco] Fetching top domains...
+2026-05-14 20:59:58,155 [INFO]   [Tranco] Got 500 URLs
+2026-05-14 20:59:58,157 [INFO]   tranco: +0 phishing, +207 legit
+2026-05-14 20:59:58,158 [INFO] 
+  Tổng URL mới: 231 (24 phishing, 207 legit)
+2026-05-14 20:59:58,158 [INFO] 
+[STEP 2] Crawl web features...
+2026-05-14 20:59:58,158 [INFO]   Crawling 24 phishing URLs...
+2026-05-14 21:00:08,670 [INFO]   Crawled: 24 total, 0 alive (status=200)
+2026-05-14 21:00:08,670 [INFO]   Crawling 207 legit URLs...
+2026-05-14 21:00:13,398 [INFO]     Crawled 50/207
+2026-05-14 21:00:29,665 [INFO]     Crawled 100/207
+2026-05-14 21:00:45,183 [INFO]     Crawled 150/207
+2026-05-14 21:01:00,218 [INFO]     Crawled 200/207
+2026-05-14 21:01:04,652 [INFO]   Crawled: 207 total, 0 alive (status=200)
+2026-05-14 21:01:04,653 [INFO]   Crawl thành công: 0 rows
+2026-05-14 21:01:04,653 [INFO] 
+[STEP 3] Merge data...
+2026-05-14 21:01:04,661 [INFO]   Merged: 569 old + 0 new = 569
+2026-05-14 21:01:04,671 [INFO]   Đã lưu: D:\bachphu_fix_updated\aiurl\data\web_features\web_features_raw.csv
+2026-05-14 21:01:04,671 [INFO] 
+[STEP 4] Retrain ensemble model...
+2026-05-14 21:01:05,454 [ERROR] UPDATE FAILED: 'is_free_platform'
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\indexes\base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'is_free_platform'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\bachphu_fix_updated\aiurl\training\auto_updater.py", line 476, in run_update
+    new_metrics = retrain(str(RAW_DATA), temp_model_dir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\training\auto_updater.py", line 316, in retrain
+    _, metrics = train_main(data_path, output_dir)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\train_v4.py", line 1013, in main
+    sw = compute_weights(df_raw, df_feat)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bachphu_fix_updated\aiurl\train_v4.py", line 750, in compute_weights
+    (df_feat["is_free_platform"] == 0)
+     ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\core\indexes\base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'is_free_platform'
+2026-05-14 21:01:05,465 [INFO] 
+============================================================
+2026-05-14 21:01:05,465 [INFO] AUTO UPDATE kết thúc | Thời gian: 73s
+2026-05-14 21:01:05,465 [INFO] Status: error: 'is_free_platform'
+2026-05-14 21:01:05,465 [INFO] ============================================================
+
+2026-05-14 21:16:29,046 [INFO] ============================================================
+2026-05-14 21:16:29,046 [INFO] AUTO UPDATE bắt đầu: 2026-05-14 21:16:29
+2026-05-14 21:16:29,046 [INFO] ============================================================
+2026-05-14 21:16:29,046 [INFO] 
+[STEP 1] Thu thập URL mới...
+2026-05-14 21:16:29,053 [INFO]   Existing URLs: 569
+2026-05-14 21:16:29,053 [INFO]   [OpenPhish] Fetching...
+2026-05-14 21:16:30,711 [INFO]   [OpenPhish] Got 300 URLs
+2026-05-14 21:16:30,715 [INFO]   openphish: +24 phishing, +0 legit
+2026-05-14 21:16:30,715 [INFO]   [Tranco] Fetching top domains...
+2026-05-14 21:16:33,910 [INFO]   [Tranco] Got 500 URLs
+2026-05-14 21:16:33,912 [INFO]   tranco: +0 phishing, +207 legit
+2026-05-14 21:16:33,912 [INFO] 
+  Tổng URL mới: 231 (24 phishing, 207 legit)
+2026-05-14 21:16:33,913 [INFO] 
+[STEP 2] Crawl web features...
+2026-05-14 21:16:33,913 [INFO]   Crawling 24 phishing URLs...
+2026-05-14 21:16:44,253 [INFO]   Crawled: 24 total, 0 alive (status=200)
+2026-05-14 21:16:44,254 [INFO]   Crawling 207 legit URLs...
+2026-05-14 21:16:48,422 [INFO]     Crawled 50/207
+2026-05-14 21:17:03,783 [INFO]     Crawled 100/207
+2026-05-14 21:17:20,300 [INFO]     Crawled 150/207
+2026-05-14 21:17:35,206 [INFO]     Crawled 200/207
+2026-05-14 21:17:39,906 [INFO]   Crawled: 207 total, 0 alive (status=200)
+2026-05-14 21:17:39,907 [INFO]   Crawl thành công: 0 rows
+2026-05-14 21:17:39,907 [INFO] 
+[STEP 3] Merge data...
+2026-05-14 21:17:39,922 [INFO]   Merged: 569 old + 0 new = 569
+2026-05-14 21:17:39,934 [INFO]   Đã lưu: D:\bachphu_fix_updated\aiurl\data\web_features\web_features_raw.csv
+2026-05-14 21:17:39,935 [INFO] 
+[STEP 4] Retrain ensemble model...
+2026-05-14 21:17:46,130 [INFO] 
+[STEP 5] Evaluate & Deploy...
+2026-05-14 21:17:46,220 [INFO]   Backup → D:\bachphu_fix_updated\aiurl\models\model_v8_backup
+2026-05-14 21:17:46,283 [INFO]   Deployed D:\bachphu_fix_updated\aiurl\models\model_v8_temp → D:\bachphu_fix_updated\aiurl\models\model_v8
+2026-05-14 21:17:46,284 [INFO]   ✓ Model mới đã được deploy!
+2026-05-14 21:17:46,298 [INFO] 
+============================================================
+2026-05-14 21:17:46,298 [INFO] AUTO UPDATE kết thúc | Thời gian: 77s
+2026-05-14 21:17:46,298 [INFO] Status: completed
+2026-05-14 21:17:46,298 [INFO] ============================================================
+

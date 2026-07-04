@@ -1,0 +1,46 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+uvicorn[standard]>=0.29.0
+fastapi>=0.111.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.9
+
+scikit-learn>=1.4.0
+xgboost>=2.0.3
+imbalanced-learn>=0.12.0
+joblib>=1.4.0
+
+# MLPClassifier đã có trong scikit-learn
+# Nếu dùng GPU cho XGBoost: pip install xgboost[gpu]
+
+shap>=0.45.0
+
+numpy>=1.26.0
+pandas>=2.2.0
+
+matplotlib>=3.8.0
+
+requests>=2.31.0
+urllib3>=2.2.0
+beautifulsoup4>=4.12.3
+httpx>=0.27.0
+
+datasets>=2.19.0
+
+tqdm>=4.66.0
+
+python-whois>=0.9.4
+
+openpyxl>=3.1.0
+
+# Bước 1 — Tạo môi trường ảo (khuyến nghị):
+# python -m venv venv 
+# source venv/bin/activate cho Linux/Mac
+# venv\Scripts\activate cho Windows  
+# Bước 2 — Cài thư viện: # pip install -r requirements.txt 
+# Bước 3 — Nếu dùng Playwright: # playwright install chromium  
+# tắt base : conda deactivate
+
+
+# python -m aiurl.training.auto_updater

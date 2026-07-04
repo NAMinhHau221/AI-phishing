@@ -1,0 +1,24 @@
+web_features patch changelog
+==================================================
+
+[A_dropped_cols]
+['is_pro', 'domain_age_unknown', 'random_subdomain_score']
+
+[B_path_depth]
+renamed to _path_depth_BIASED
+
+[C_domain_age_fix]
+2561 rows: 0 → -1
+
+[D_subdomain]
+OK
+
+[E_balance]
+4948 ph + 7030 lg → 4948+4948=9896
+
+[F_binary_types]
+all OK
+
+
+Final shape: (9896, 58)
+Label distribution: {1: 4948, 0: 4948}

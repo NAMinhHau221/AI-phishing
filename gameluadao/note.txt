@@ -1,0 +1,6 @@
+game trên web 
+game như qizz ấy chs chung ( ko chung thì có bxh) đc thì tốt
+câu hỏi có time chạy để tính điểm, cho 1 cái ảnh ( 1email, 1 tin nhắn, 1 trang web) 
+cho 2 loại đáp án 1 là lừa đảo, 2 là an toàn cho người dùng click ý tưởng sơ lược là v
+
+html css js

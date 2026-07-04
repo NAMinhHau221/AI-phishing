@@ -1,0 +1,19 @@
+# Models
+*.pkl
+*.zip
+models/
+
+# Large datasets
+dataset/
+*.csv
+
+# Cache
+__pycache__/
+*.pyc
+
+# Python environment
+.venv/
+venv/
+
+aiurl/data/filters/filter_list.json
+aiurl/data/filters/snapshots/

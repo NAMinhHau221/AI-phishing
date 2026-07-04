@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="gameQ&A" content="width=device-width, initial-scale=1.0">
+    <title>Chống lừa đảo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/icon/logo.png">
+        </div>
+
+        <div class="joinGame">
+            <h1>Join Game? Enter PIN:</h1>
+            <input id="roomInput" type="text" placeholder="123 456" maxlength="6">
+            <button onclick="joinGame()">Join</button>
+            <button onclick="createGame()">Create</button>
+        </div>
+
+        <div class="actions">
+            <button class="profile">
+                <img src="assets/icon/profile.png">
+            </button>
+        </div>
+        <!-- Profile Modal -->
+        <div id="profileModal" class="modal hidden">
+            <div class="modal-content">
+                <h2>👤 Hồ sơ người chơi</h2>
+
+                <div class="avatar-section">
+                    <img id="currentAvatar" src="assets/avatar/1.png">
+
+                    <select id="avatarSelect">
+                        <option value="1.png">Avatar 1</option>
+                        <option value="2.png">Avatar 2</option>
+                        <option value="3.png">Avatar 3</option>
+                        <option value="4.png">Avatar 4</option>
+                        <option value="5.png">Avatar 5</option>
+                        <option value="6.png">Avatar 6</option>
+                        <option value="7.png">Avatar 7</option>
+                        <option value="8.png">Avatar 8</option>
+                        <option value="9.png">Avatar 9</option>
+                        <option value="10.png">Avatar 10</option>
+                        <option value="11.png">Avatar 11</option>
+                        <option value="12.png">Avatar 12</option>
+                        <option value="13.png">Avatar 13</option>
+                        <option value="14.png">Avatar 14</option>
+                        <option value="15.png">Avatar 15</option>
+                        <option value="16.png">Avatar 16</option>
+                        <option value="17.png">Avatar 17</option>
+                        <option value="18.png">Avatar 18</option>
+                        <option value="19.png">Avatar 19</option>
+                        <option value="20.png">Avatar 20</option>
+                    </select>
+                </div>
+
+                <input type="text" id="playerNameInput" placeholder="Nhập tên người chơi">
+
+                <div class="modal-buttons">
+                    <button id="saveProfile">Lưu</button>
+                    <button id="closeProfile">Đóng</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <hr class="divider">
+
+    <footer>
+        <div class="QnA">
+
+        </div>
+    </footer>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <img src="assets/icon/logo.png">
+        </div>
+
+        <div class="cert">
+            <div class="cert-item">
+                <p>Thành viên Hiệp hội an ninh mạng Quốc gia</p>
+                <img src="assets/icon/nca.png" alt="NCA">
+            </div>
+
+            <div class="cert-item">
+                <p>Thành viên Liên minh An Ninh Mạng VSecurity</p>
+                <img src="assets/icon/visecurity.png" alt="ViSecurity">
+            </div>
+        </div>
+
+        <div class="social">
+            <i class="fab fa-facebook"></i>
+            <i class="fas fa-envelope"></i>
+            <i class="fas fa-users"></i>
+            <i class="fab fa-discord"></i>
+            <i class="fab fa-telegram"></i>
+            <i class="fab fa-tiktok"></i>
+        </div>
+
+        <div class="info">
+            <p>Bản quyền © ChongLuaDao 2026</p>
+            <p>Liên hệ: <span>vamdc9948@gmail.com</span></p>
+            <p>Công ty TNHH VAMDC SECURITY AI</p>
+        </div>
+
+        <div class="policy">
+            <p>
+                Trang web này được bảo vệ bởi reCAPTCHA và<br>
+                <a href="#">Chính sách</a> và <a href="#">Điều khoản Dịch vụ</a> của Google áp dụng.
+            </p>
+            <p>Thiết kế bởi: <a href="#">Lucky Stom</a></p>
+            <p>Code: <a href="#">VAMDC Team</a></p>
+        </div>
+    </aside>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

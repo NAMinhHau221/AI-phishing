@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kahoot Scam Quiz</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #46178f, #6c2bd9);
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+        }
+        
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            font-size: 25px;
+            font-weight: bold;
+        }
+        
+        #timerBar {
+            width: 100%;
+            height: 12px;
+            background: #ddd;
+        }
+        
+        #timerFill {
+            height: 100%;
+            width: 100%;
+            background: #ff3355;
+            transition: 1s linear;
+        }
+        
+        #question {
+            margin: 20px;
+            font-size: 32px;
+        }
+        
+        #img {
+            width: 400px;
+            max-height: 300px;
+            object-fit: contain;
+            border-radius: 20px;
+            background: white;
+            padding: 10px;
+        }
+        
+        #answers {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+        
+        .answer-btn {
+            padding: 25px;
+            font-size: 22px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 15px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        
+        .answer-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .red {
+            background: #e21b3c;
+        }
+        
+        .blue {
+            background: #1368ce;
+        }
+        
+        .yellow {
+            background: #d89e00;
+        }
+        
+        .green {
+            background: #26890c;
+        }
+        
+        #leaderboardModal {
+            display: none;
+            position: fixed;
+            top: 20%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            color: black;
+            padding: 30px;
+            border-radius: 20px;
+            width: 400px;
+        }
+        
+        .winner {
+            color: gold;
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div>🎮 Scam Quiz</div>
+        <div id="timerText">10s</div>
+    </div>
+
+    <div id="timerBar">
+        <div id="timerFill"></div>
+    </div>
+
+    <h1 id="question">Waiting...</h1>
+
+    <img id="img">
+
+    <div id="answers"></div>
+
+    <div id="leaderboardModal">
+        <h2>🏆 Leaderboard</h2>
+        <div id="leaderboardContent"></div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/game.js"></script>
+
+</body>
+
+</html>

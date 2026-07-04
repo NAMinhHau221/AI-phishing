@@ -1,0 +1,492 @@
+{
+  "date": "2026-05-09",
+  "generated_at": "2026-05-09T04:50:42.519189+00:00",
+  "build_seconds": 18.6,
+  "phishing": {
+    "count": 50,
+    "target": 50,
+    "sources": [
+      "openphish",
+      "phishtank"
+    ],
+    "items": [
+      {
+        "url": "https://netlfix-clone-b5f18.web.app/",
+        "probability": 0.8254,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://startling-chebakia-259d21.netlify.app/pr",
+        "probability": 0.9591,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://member-account.busines-help-center.com/",
+        "probability": 0.8465,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://tdeignan0.wixstudio.com/tomdeignan",
+        "probability": 0.9749,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.gimot.buzz/OfirZIrv/br-pt/",
+        "probability": 0.9905,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://aicc108-demo.pages.dev/title/81040344.html/",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://discord-login-page-clone.vercel.app/",
+        "probability": 0.9819,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://exodes-platform.wixstudio.com/home",
+        "probability": 0.6798,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://of-hearts-and-minds.ghost.io/buried-in-svalbard/",
+        "probability": 0.7126,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://waqasrajput123.github.io/Amazon_Clone/",
+        "probability": 0.9413,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://web-git-thomas-revertdd-uniswap.vercel.app/positions",
+        "probability": 0.9836,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://startgetting-us.zapier.app/login",
+        "probability": 0.9688,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://v0-pedidos-chop.vercel.app/?gad_source=1&amp;gad_campaignid=23755779997&amp;gbraid=0AAAABDYhK2GEqR2oJYpSN5RNc3I4nTV69&amp;gclid=EAIaIQobChMI8NqLjrOglAMVLlRIAB1EvwOCEAMYASAAEgLsc_D_BwE",
+        "probability": 0.861,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://fnxx.info/qcc7bc406p80df4f41192bf69ef22c9376ae.html",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://bi-lian-zi-xun.ghost.io/articles/2026-how-to-respond-to-crypto-wallet-hack-2/",
+        "probability": 0.7492,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://kishore1803.github.io/Netflix-Project/tv.html",
+        "probability": 0.9559,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://desktop-ledgar.zapier.app/live",
+        "probability": 0.883,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://oixjajs-c5aqdpcab4fscccp.z03.azurefd.net/",
+        "probability": 0.956,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://steveganger.wixstudio.com/blog/post/top-asset-tokenization-development",
+        "probability": 0.9404,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegrolokainie.182652h2.sbs",
+        "probability": 0.6464,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://storage.ghost.io/c/7d/ce/7dceaca6-6fe7-48fd-aa70-3460f16ea013/content/files/2024/10/Softwar_-A-Novel-Theory-on-Powe---Jason-P.-Lowery.pdf",
+        "probability": 0.8908,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://anjinalluri1029.github.io/webpageairbnb/",
+        "probability": 0.6895,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro-lokalnie.fos23818291.lat/",
+        "probability": 0.7943,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro-lokalnie.ofert3029102-3f.shop/",
+        "probability": 0.7668,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://en-ledger-live-ion.pages.dev/",
+        "probability": 0.8921,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.nextairbnbclone.vercel.app/",
+        "probability": 0.7239,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro.ofert3029102-3f.shop/",
+        "probability": 0.7631,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://deepshikhapal1608-bot.github.io/amazon-clone/",
+        "probability": 0.6705,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://fahmida-urmi.github.io/Airbnb_project/",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://dpd.potvrdanarudzbe9842564.shop/vjhminh/",
+        "probability": 0.8669,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://meta-credit.agency-manager-support.com/",
+        "probability": 0.842,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://lycominglineage.wixstudio.com/lycominglineage/research-tools",
+        "probability": 0.9743,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://us-started-desktops.wixstudio.com/en-us",
+        "probability": 0.9563,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://trezzor-bridge-enus.zapier.app/sso",
+        "probability": 0.969,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://mail-proton-me.github.io/m365-index/",
+        "probability": 0.9646,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://widoazaew-arcna4erbzgmb2hn.z03.azurefd.net/",
+        "probability": 0.9561,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://facebook-program.invoice-ads-process.com",
+        "probability": 0.8217,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://pyraworld.wixstudio.com/pyratoken",
+        "probability": 0.9333,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegrolokalnie.oferta65422643.shop",
+        "probability": 0.7902,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://dpd.kpqvrztxyl.cfd/com/",
+        "probability": 0.9756,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://upwopldexliang-us.godaddysites.com/",
+        "probability": 0.8597,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ndx-logn-en.pages.dev/hacklink-panel-hacklink-satin-al-346",
+        "probability": 0.6477,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://facebook-request.invoice-ads-process.com",
+        "probability": 0.8217,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ledgelive.wixstudio.com/us-en",
+        "probability": 0.9339,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://storage.ghost.io/c/dd/1e/dd1ec1db-cd72-4dee-8773-9e21bb4c729e/content/files/2025/10/the-stable-door-opens-how-tokenized-cash-enables-next-gen-payments-v2.pdf",
+        "probability": 0.909,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://dlr-design.com/KCuj2I5A",
+        "probability": 0.9211,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegro-lokalnie.354903tgiu34.shop/",
+        "probability": 0.7962,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegrolokalnie.pl-752936.click",
+        "probability": 0.8589,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegrolokalnie.pl-oferta-047177732.lat/oferta/apple-mac-studio-m1-max-64gb-ram-1tb-ssd-2022",
+        "probability": 0.8364,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://l.wl.co/l?u=https://qr-codes.io/1BWw2l",
+        "probability": 0.9522,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      }
+    ]
+  },
+  "legit": {
+    "count": 20,
+    "target": 20,
+    "source": "tranco_top1m",
+    "items": [
+      {
+        "url": "https://ifunny.mobi",
+        "domain": "ifunny.mobi",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://salt.org",
+        "domain": "salt.org",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://jbpixbet.com",
+        "domain": "jbpixbet.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://talentchemicals.com",
+        "domain": "talentchemicals.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://sterling.ca",
+        "domain": "sterling.ca",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://halo88terbang.pro",
+        "domain": "halo88terbang.pro",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://tobiidynavox.com",
+        "domain": "tobiidynavox.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://bdzybf22.com",
+        "domain": "bdzybf22.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://mynamestats.com",
+        "domain": "mynamestats.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://nxttrans.com",
+        "domain": "nxttrans.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://kootstra.frl",
+        "domain": "kootstra.frl",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://netcity.pl",
+        "domain": "netcity.pl",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://wolfshopbrasil.net",
+        "domain": "wolfshopbrasil.net",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://abc7amarillo.com",
+        "domain": "abc7amarillo.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://partnertops.com",
+        "domain": "partnertops.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://giessescampoli.com",
+        "domain": "giessescampoli.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://chuhaijiang.com",
+        "domain": "chuhaijiang.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://akak.cloud",
+        "domain": "akak.cloud",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://oruzhieshop.net",
+        "domain": "oruzhieshop.net",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://cge.digital",
+        "domain": "cge.digital",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "date": "2026-05-05",
+  "generated_at": "2026-05-05T16:35:38.062491+00:00",
+  "build_seconds": 19.1,
+  "phishing": {
+    "count": 50,
+    "target": 50,
+    "sources": [
+      "openphish",
+      "phishtank"
+    ],
+    "items": [
+      {
+        "url": "http://facebook-agency.invoice-ads-agency.com/",
+        "probability": 0.7948,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://member50.hub-agency-digital.com/",
+        "probability": 0.8439,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://connects-bridges.wixstudio.com/us-en",
+        "probability": 0.9357,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://bafkreic3djpit4iktwj3r5g5pjmnasknidpbtoyqmb5pp2gw42y6ebt3fm.ipfs.dweb.link/",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://pjempresasbradesco.digital/",
+        "probability": 0.8077,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://oklahoma.gov-lag.help/",
+        "probability": 0.7565,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ecountt.vercel.app/",
+        "probability": 0.9321,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://officialstarts.wixstudio.com/en-us",
+        "probability": 0.7619,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://portal.gov-mvu.click/",
+        "probability": 0.7519,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://twhsl-qkns-r1he.p-5jwrf2lw.workers.dev/l/Inorel1@a9d78d9ebf08b25f68a32bd3a546799be547.org",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegrolokalne.pl-oferta543321.lol",
+        "probability": 0.9275,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegrolokalne.pl-58912412421.xyz",
+        "probability": 0.9898,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://suitestartr.wixstudio.com/us-en",
+        "probability": 0.9087,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://grezumeme-nagritott-f2d175.pages.dev/account-support.html",
+        "probability": 0.9379,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegrolokalnie.37265235.lol/oferta/bagaznik-rowerowy-na-hak-thule-euroclassic-g6-929-3-4-rowery-adapter?fbclid=iwy2xjawrlyqflehrua2flbqixmabzcnrjbmfwcf9pzbaymjiwmzkxnzg4mjawodkyaaee1bgmebo8lh-lov0-b4qt79eg1g62w-xsoanlt8_3vni9xth3bcyxu0qeuui_aem_dzyu1i5gw_ul143rlzy-wq",
+        "probability": 0.936,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://tx.gov-xcr.help/",
+        "probability": 0.7157,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://sso-auth.com/E.NPMUiuIRNn_HTw",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://823je74.top/gi7ywruc/eHVPyX/caZW4R",
+        "probability": 0.983,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.ext-536805.pro/",
+        "probability": 0.8129,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.ext-536805.pro/captcha.php",
+        "probability": 0.9241,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://z1.nwxtku6.click/metalworkservice/index.php/",
+        "probability": 0.9332,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://gov-mbg.click/",
+        "probability": 0.7055,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://innodoanythingoty.weebly.com/",
+        "probability": 0.8795,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://sbcglobal-att-signing-edf558.webflow.io/",
+        "probability": 0.9689,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://zmodjbtmsf.yoga/",
+        "probability": 0.9243,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://blue-checkmark-invite.vercel.app/",
+        "probability": 0.968,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://member47.agency-network-invoice.com/",
+        "probability": 0.8884,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://dam-2598cd51.cierraplastics.com/?88dd8&id=5sconseil.fr",
+        "probability": 0.9851,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegrolokalnie.wiosenne-okazje-2026-vcxcmk2.sbs/oferta/plac-zabaw-dla-dzieci-domek-dla-dzieci-z-drewna-71655d",
+        "probability": 0.9535,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro-lokalnie.40023i-s.shop",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro-lokalnie.2092176347684534.lat/",
+        "probability": 0.8652,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://utah.gov-mby.click/",
+        "probability": 0.7339,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://registro-digital-2026-amnl.cr-web.workers.dev/servicios",
+        "probability": 0.6215,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.preban.top/",
+        "probability": 0.8445,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.3658d30.cc/",
+        "probability": 0.9429,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.info-saisonpotal.com/",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://roulure.jpod10884268.pro/",
+        "probability": 0.8542,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://oklahoma.gov-xvq.help/",
+        "probability": 0.7565,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://info-saisonpotal.com/",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://vidal.jpod10884268.pro/capchat.php",
+        "probability": 0.9445,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://tnzq.cc/",
+        "probability": 0.8723,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegrolokalnie.oferta-38433-pl.shop/hulajnoga-elektryczna-kukirin-/62793",
+        "probability": 0.9453,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://nest-foundation.webflow.io/curriculum-teacher-portal/curriculum-portal-page",
+        "probability": 0.929,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.netflix-clone-cyan-seven.vercel.app/",
+        "probability": 0.9238,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://sync-vault-lpwq.p-zhge84gd.workers.dev/l/sIybf8w5PYI/",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://cas-sfr-fr.s-host.net/",
+        "probability": 0.914,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://notifyhubss.net/yb6167aa2c5a65483el9f5624528e676071e.html",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://sso-learn-kucoin-visit.typedream.app/",
+        "probability": 0.6277,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://meta-verification.invoice-ads-manager.com/",
+        "probability": 0.8114,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://shppebr.vercel.app/",
+        "probability": 0.8067,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      }
+    ]
+  },
+  "legit": {
+    "count": 20,
+    "target": 20,
+    "source": "tranco_top1m",
+    "items": [
+      {
+        "url": "https://einpresswire.com",
+        "domain": "einpresswire.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://windfiles.com",
+        "domain": "windfiles.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://boldorange.com",
+        "domain": "boldorange.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://sylvesterstallone.com",
+        "domain": "sylvesterstallone.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://cotogoto.jp",
+        "domain": "cotogoto.jp",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://sacrt.com",
+        "domain": "sacrt.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://neon.com.br",
+        "domain": "neon.com.br",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://readings.com.au",
+        "domain": "readings.com.au",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://stackstorage.com",
+        "domain": "stackstorage.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://upcominghorrormovies.com",
+        "domain": "upcominghorrormovies.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://klorane.com",
+        "domain": "klorane.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://cs.yellowblue.io",
+        "domain": "cs.yellowblue.io",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://mademoiselledanse.com",
+        "domain": "mademoiselledanse.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://doctruyen3qhubk.net",
+        "domain": "doctruyen3qhubk.net",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://jsafra.com.br",
+        "domain": "jsafra.com.br",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://nic.bet",
+        "domain": "nic.bet",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://stwsports.com",
+        "domain": "stwsports.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://qkfmjcgse.com",
+        "domain": "qkfmjcgse.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://berkmedya.com.tr",
+        "domain": "berkmedya.com.tr",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://worldvision.org.uk",
+        "domain": "worldvision.org.uk",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      }
+    ]
+  }
+}

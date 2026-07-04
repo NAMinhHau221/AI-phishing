@@ -1,0 +1,265 @@
+/* RESET + BASE */
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.divider {
+    border: #000000 solid 1px;
+    height: 1px;
+    background-color: #000000;
+    margin: 0 30px;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 30px;
+}
+
+.logo {
+    padding: 0px 50px;
+    padding-left: 0px;
+}
+
+.logo img {
+    width: 300px;
+    border-radius: 30%;
+}
+
+.joinGame {
+    display: flex;
+    gap: 20px;
+    background-color: #f3aba4;
+    padding: 20px 40px;
+    border-radius: 20px;
+    width: 1000px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.joinGame h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.joinGame input {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 3px solid black;
+    outline: none;
+    width: 200px;
+    height: 45px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 10px;
+    background-color: #ffffff;
+}
+
+.joinGame button {
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: 3px solid black;
+    background-color: #eee;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 0px 60px;
+    padding-right: 0px;
+}
+
+.actions button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid black;
+    background-color: #eee;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.actions img {
+    width: 35px;
+}
+
+
+/* FOOTER */
+
+footer {
+    flex: 0 0 auto;
+    padding: 30px;
+}
+
+
+/* ASIDE */
+
+aside.sidebar {
+    margin-top: auto;
+    background: #0f3d3e;
+    color: #e6f4f4;
+    padding: 50px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.sidebar .logo img {
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.info {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.info span {
+    color: #00e676;
+    font-weight: 500;
+}
+
+.sidebar .cert {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.cert-item {
+    text-align: center;
+}
+
+.cert-item p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.cert-item img {
+    width: 170px;
+    height: 50px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.social {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.social i {
+    font-size: 20px;
+    margin-left: 10px;
+    padding: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.social i:hover {
+    background: #00e676;
+    color: #0f3d3e;
+}
+
+.policy {
+    text-align: right;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.policy a {
+    color: #00e676;
+    text-decoration: none;
+}
+
+.policy a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    aside.sidebar {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .social,
+    .policy {
+        text-align: center;
+    }
+    .sidebar .cert {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.avatar-section img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.modal-buttons {
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}

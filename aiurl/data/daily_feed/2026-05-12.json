@@ -1,0 +1,492 @@
+{
+  "date": "2026-05-12",
+  "generated_at": "2026-05-12T12:58:54.047286+00:00",
+  "build_seconds": 20.9,
+  "phishing": {
+    "count": 50,
+    "target": 50,
+    "sources": [
+      "openphish",
+      "phishtank"
+    ],
+    "items": [
+      {
+        "url": "http://inner.website/x95b2f9c309e3647a0u9ef661deqdccf10c7.html",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://windoww.b-cdn.net/11a.html?eta=falossys@b49bbf7db86c588a1447e3c1d57b7d54da54.org/",
+        "probability": 0.9661,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://t-mobile.vluhnf.top/pay?Opq=tvY0v?LlX=4T5Ma",
+        "probability": 0.8702,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://e7-ledger-livelogin-battery-support.vercel.app/ledger%20form/device.html",
+        "probability": 0.9612,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://divine-copy-813924.framer.app/",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://vr-codep.github.io/portalbancolseguro",
+        "probability": 0.9796,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://gvdr.jdevcloud.com/cgn/pnsl/biblioteca/corr.php",
+        "probability": 0.9863,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://empresasenegocio.info/",
+        "probability": 0.9957,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://barclays-banking.net/landing/form/b87ccaaf-29ad-4d9c-97e5-1fff10fbd579",
+        "probability": 0.9368,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://barclays-banking.net/landing/form/d476527d-e94c-4440-9f88-010a98b3710a",
+        "probability": 0.9129,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://oboticario-revendas.vercel.app/",
+        "probability": 0.7541,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://docusignature-firmar.github.io/pdf/",
+        "probability": 0.6461,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegro.smartowo291821043h4.lat",
+        "probability": 0.9198,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://2469hxe.cfd/1ul311yx/G0trut/ovlzZZ",
+        "probability": 0.6644,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://sebceqit.com/HoeaNata/",
+        "probability": 0.7544,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://nafrokert.weebly.com/administratora.html",
+        "probability": 0.6554,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://agiletransport.ch/",
+        "probability": 0.714,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.eavizer.com/awb-login/pRVAQ9gQYB/",
+        "probability": 0.7082,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://track-desktoplive.wixstudio.com/us-en",
+        "probability": 0.9432,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://update-billing-netflix.shekinahglory.co.zw/",
+        "probability": 0.9794,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://access-console.credit-agency-meta.com/",
+        "probability": 0.8419,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegro.982340h452367482345.lat/",
+        "probability": 0.8823,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://meta-id19239259.invoice-ads-program.com/",
+        "probability": 0.6236,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://onlineugyintezes-villanyszamlaja-hu.com/support/alert/",
+        "probability": 0.9557,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://live-ledgercom.zapier.app/start",
+        "probability": 0.897,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://web2.pancake.run/liquidity/pool/bsc/0xB3F27Fe82Bd1e5D7458E02b543CF0C6610fFAD83",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://dervy.vercel.app/",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://support-space.credit-agency-meta.com/",
+        "probability": 0.8256,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://workingweekblessed-v7tzzbd59b.edgeone.cool/?eo_token=037beb0fdfdebd9269e61c45ac022617",
+        "probability": 0.9706,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegro-lokalnie.sma120832-h54.lat/",
+        "probability": 0.7273,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://docusignature-firmar.github.io/pdf",
+        "probability": 0.6401,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://mein-pp.online/index.php",
+        "probability": 0.9579,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://app-suittrez.wixstudio.com/home",
+        "probability": 0.9037,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://formulario-gestion-2026-amnhk.cr-web.workers.dev/servicios",
+        "probability": 0.6655,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.update.youcreadio.cfd/",
+        "probability": 0.7948,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegro-lokalnie.707447457345.lat",
+        "probability": 0.9317,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://glamorous-orchid-500382.framer.app/",
+        "probability": 0.6705,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.hdef.online/Facebooksupport.CZ",
+        "probability": 0.9756,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://eu.jotform.com/app/251812595384363",
+        "probability": 0.8567,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://equilib-revital.com/checkout.php?price=MTM1MDA%3D",
+        "probability": 0.9741,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro.smar1029638.lat",
+        "probability": 0.7331,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://allegro-lokalnie.oppp8129902.shop/",
+        "probability": 0.7935,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://zwifhugtt.top/mx",
+        "probability": 0.946,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://strange-layout-366832.framer.app/",
+        "probability": 0.68,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://meta-id2336.agency-manager-support.com/",
+        "probability": 0.898,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://t-mobile.xezsqa.top/pay?HAu=pthI1?pTU=mXaFF",
+        "probability": 0.8702,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://wwqewqe.weebly.com/",
+        "probability": 0.6143,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://alphabankgr.netlify.app/",
+        "probability": 0.8495,
+        "confidence": "CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.hub-26589538.pro/captcha.php",
+        "probability": 0.9199,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://citibankonlline.com/?ch=1&js=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJKb2tlbiIsImV4cCI6MTc3ODU1MTE2OCwiaWF0IjoxNzc4NTQzOTY4LCJpc3MiOiJKb2tlbiIsImpzIjoxLCJqdGkiOiIzMm5hZ2s2cnFkcDY2dmswcTA2ZzRyczEiLCJuYmYiOjE3Nzg1NDM5NjgsInRzIjoxNzc4NTQzOTY4MDk2NzcwfQ.n9PwIBN3pKTDAATlqQDG0prdcarrdjiC5UfcxV_UObY&sid=71dcb287-4d95-11f1-911d-2ded4648c92c",
+        "probability": 0.947,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      }
+    ]
+  },
+  "legit": {
+    "count": 20,
+    "target": 20,
+    "source": "tranco_top1m",
+    "items": [
+      {
+        "url": "https://zee61partners.xyz",
+        "domain": "zee61partners.xyz",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://solarehotels.com",
+        "domain": "solarehotels.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://hato.co.jp",
+        "domain": "hato.co.jp",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://xn--dnemarkangen-gcb.de",
+        "domain": "xn--dnemarkangen-gcb.de",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://centrotrans.com",
+        "domain": "centrotrans.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://datadns.ch",
+        "domain": "datadns.ch",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://alkosto.com",
+        "domain": "alkosto.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://dakota.mn.us",
+        "domain": "dakota.mn.us",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://presentationmagazine.com",
+        "domain": "presentationmagazine.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://bona-market.ru",
+        "domain": "bona-market.ru",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://seeums.com",
+        "domain": "seeums.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://izielnik.pl",
+        "domain": "izielnik.pl",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://spedingo.com",
+        "domain": "spedingo.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://amplis.com.br",
+        "domain": "amplis.com.br",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://99soya.shop",
+        "domain": "99soya.shop",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://tjep.eu",
+        "domain": "tjep.eu",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://dresscode.ai",
+        "domain": "dresscode.ai",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://gateauetcuisinerachida.com",
+        "domain": "gateauetcuisinerachida.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://trackabi.com",
+        "domain": "trackabi.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://6hhwin.com",
+        "domain": "6hhwin.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      }
+    ]
+  }
+}

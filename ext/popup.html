@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>VAMDC</title>
+  <style>
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Segoe UI",-apple-system,sans-serif; width:300px; background:#0d0d0d; color:#f0f0f0; font-size:13px; }
+
+    /* Header */
+    .header { display:flex; align-items:center; justify-content:space-between; padding:10px 12px; border-bottom:1px solid rgba(255,255,255,0.07); background:#161616; }
+    .logo { display:flex; align-items:center; gap:7px; font-weight:700; font-size:13px; }
+    .logo-dot { width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#d4a017,#f0c040);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;color:#000; }
+    .header-right { display:flex; align-items:center; gap:6px; }
+    .status-dot { width:6px;height:6px;border-radius:50%;background:#505050; }
+    .status-dot.online  { background:#3dba6f; box-shadow:0 0 5px rgba(61,186,111,0.5); }
+    .status-dot.offline { background:#e05252; }
+    .header-sub { font-size:10px; color:#505050; }
+
+    /* Tabs */
+    .tabs { display:flex; border-bottom:1px solid rgba(255,255,255,0.07); }
+    .tab { flex:1; padding:7px; text-align:center; font-size:11px; color:#484848; cursor:pointer; border:none; background:none; transition:color .2s; border-bottom:2px solid transparent; }
+    .tab.active { color:#d4a017; border-bottom-color:#d4a017; }
+    .tab:hover:not(.active) { color:#707070; }
+
+    /* Tab panels */
+    .panel { display:none; }
+    .panel.active { display:block; }
+
+    /* URL Bar */
+    .url-bar { padding:7px 12px; background:#111; border-bottom:1px solid rgba(255,255,255,0.05); display:flex; align-items:center; gap:6px; }
+    .url-text { font-size:11px;color:#606060;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1; }
+    .proto-safe { color:#3dba6f; }
+    .proto-risk { color:#e05252; }
+    .auto-badge { display:inline-flex;align-items:center;gap:4px;font-size:10px;color:#505050;white-space:nowrap;flex-shrink:0; }
+    .auto-dot { width:5px;height:5px;border-radius:50%;background:#d4a017;animation:blink 1.2s infinite; }
+    @keyframes blink { 0%,100%{opacity:1}50%{opacity:0.15} }
+
+    /* Loading */
+    .loading-area { padding:18px 12px; text-align:center; }
+    .spin { width:24px;height:24px;border:2.5px solid rgba(212,160,23,0.15);border-top-color:#d4a017;border-radius:50%;animation:spin 0.8s linear infinite;margin:0 auto 8px; }
+    @keyframes spin { to{transform:rotate(360deg)} }
+    .loading-text { font-size:12px; color:#606060; }
+    .loading-steps { margin-top:8px; }
+    .lstep { font-size:10px;color:#3a3a3a;padding:2px 0;transition:color .3s; }
+    .lstep.active { color:#d4a017; }
+    .lstep.done   { color:#3dba6f; }
+
+    /* Result */
+    .result-area { padding:10px 12px; display:none; }
+    .verdict-banner { display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;margin-bottom:8px; }
+    .verdict-banner.phishing { background:rgba(224,82,82,0.1);border:1.5px solid rgba(224,82,82,0.3); }
+    .verdict-banner.safe     { background:rgba(61,186,111,0.1);border:1.5px solid rgba(61,186,111,0.3); }
+    .v-icon { font-size:24px;flex-shrink:0; }
+    .v-text { flex:1;min-width:0; }
+    .v-main { font-size:15px;font-weight:800;letter-spacing:0.03em; }
+    .v-main.phishing { color:#e05252; }
+    .v-main.safe     { color:#3dba6f; }
+    .v-sub { font-size:11px;color:#707070;margin-top:2px;line-height:1.35; }
+    .xai-mini { margin-bottom:8px; }
+    .xai-mini-title { font-size:10px;color:#484848;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:5px; }
+    .xai-item { display:flex;align-items:flex-start;gap:6px;padding:5px 8px;border-radius:6px;margin-bottom:4px;font-size:11px;line-height:1.35; }
+    .xai-item.risk { background:rgba(224,82,82,0.07);border:1px solid rgba(224,82,82,0.18); }
+    .xai-item.safe { background:rgba(61,186,111,0.07);border:1px solid rgba(61,186,111,0.18); }
+    .actions { display:flex;gap:6px; }
+    .act-btn { flex:1;padding:6px 8px;border-radius:7px;font-size:11px;font-weight:600;cursor:pointer;border:none;transition:all .2s; }
+    .act-recheck { background:#1a1a1a;border:1px solid rgba(255,255,255,0.08);color:#707070; }
+    .act-recheck:hover { color:#f0f0f0;border-color:rgba(255,255,255,0.18); }
+    .act-copy { background:rgba(212,160,23,0.1);border:1px solid rgba(212,160,23,0.3);color:#d4a017; }
+    .act-copy:hover { background:rgba(212,160,23,0.2); }
+
+    .error-box { margin:8px 12px;padding:8px 10px;background:rgba(224,82,82,0.08);border:1px solid rgba(224,82,82,0.22);border-radius:7px;font-size:11px;color:#e05252;display:none; }
+
+    .manual-toggle { text-align:center;padding:5px;border-top:1px solid rgba(255,255,255,0.04); }
+    .manual-toggle-btn { background:none;border:none;font-size:10px;color:#383838;cursor:pointer;transition:color .2s; }
+    .manual-toggle-btn:hover { color:#606060; }
+    .manual-area { padding:7px 12px;border-top:1px solid rgba(255,255,255,0.05);display:none;gap:6px; }
+    .manual-area.open { display:flex; }
+    .url-inp { flex:1;padding:5px 9px;background:#1a1a1a;border:1px solid rgba(255,255,255,0.08);border-radius:7px;color:#f0f0f0;font-size:11px;outline:none; }
+    .url-inp:focus { border-color:rgba(212,160,23,0.4); }
+    .url-inp::placeholder { color:#3a3a3a; }
+    .check-btn { padding:5px 10px;background:linear-gradient(135deg,#d4a017,#c8950f);border:none;border-radius:7px;color:#000;font-weight:700;font-size:11px;cursor:pointer; }
+    .check-btn:disabled { opacity:0.5;cursor:not-allowed; }
+
+    /* Email tab */
+    .email-status { padding:10px 12px; }
+    .email-server-row { display:flex;align-items:center;gap:8px;padding:8px 10px;background:#111;border-radius:8px;margin-bottom:8px;font-size:11px;color:#606060; }
+    .email-server-dot { width:7px;height:7px;border-radius:50%;background:#505050;flex-shrink:0; }
+    .email-server-dot.online  { background:#3dba6f; }
+    .email-server-dot.offline { background:#e05252; }
+    .email-hint { font-size:11px;color:#484848;text-align:center;padding:8px 0; }
+
+    .hist-list { padding:4px 12px 8px; max-height:180px; overflow-y:auto; }
+    .hist-item { display:flex;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,0.04); }
+    .hist-dot  { width:7px;height:7px;border-radius:50%;flex-shrink:0; }
+    .hist-subj { flex:1;font-size:11px;color:#707070;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+    .hist-badge{ font-size:10px;padding:1px 6px;border-radius:10px;flex-shrink:0; }
+    .hist-time { font-size:10px;color:#383838;flex-shrink:0; }
+    .empty-history { font-size:11px;color:#383838;text-align:center;padding:16px 0; }
+    .hist-clear { display:block;margin:4px auto;background:none;border:none;font-size:10px;color:#383838;cursor:pointer; }
+    .hist-clear:hover { color:#606060; }
+
+    /* Bottom */
+    .bottom-bar { display:flex;align-items:center;justify-content:space-between;padding:5px 12px;border-top:1px solid rgba(255,255,255,0.04); }
+    .config-mini { display:flex;align-items:center;gap:5px; }
+    .config-inp-mini { background:none;border:none;font-size:10px;color:#383838;width:130px;outline:none; }
+    .config-inp-mini:focus { color:#606060; }
+    .footer-txt { font-size:10px;color:#303030; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">
+      <div class="logo-dot">V</div>
+      VAMDC
+    </div>
+    <div class="header-right">
+      <div class="status-dot" id="status-dot"></div>
+      <div class="header-sub">AI Detector</div>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" id="tab-url">🔗 Check URL</button>
+    <button class="tab"        id="tab-email">📧 Email</button>
+  </div>
+
+  <!-- ── URL Panel ── -->
+  <div class="panel active" id="panel-url">
+    <div class="url-bar">
+      <div class="url-text" id="cur-url">Đang tải...</div>
+      <div class="auto-badge" id="auto-badge"><div class="auto-dot"></div>tự check</div>
+    </div>
+    <div class="loading-area" id="loading-area">
+      <div class="spin"></div>
+      <div class="loading-text">Đang phân tích trang...</div>
+      <div class="loading-steps">
+        <div class="lstep" id="ls1">○ Kết nối</div>
+        <div class="lstep" id="ls2">○ Phân tích</div>
+        <div class="lstep" id="ls3">○ AI suy nghĩ</div>
+      </div>
+    </div>
+    <div class="error-box" id="err-box"></div>
+    <div class="result-area" id="result-area">
+      <div class="verdict-banner" id="verdict-banner">
+        <div class="v-icon" id="v-icon">?</div>
+        <div class="v-text">
+          <div class="v-main" id="v-main">—</div>
+          <div class="v-sub"  id="v-sub">—</div>
+        </div>
+      </div>
+      <div class="xai-mini" id="xai-mini"></div>
+      <div class="actions">
+        <button class="act-btn act-recheck" id="act-recheck">🔄 Check lại</button>
+        <button class="act-btn act-copy"    id="act-copy">📋 Copy</button>
+      </div>
+    </div>
+    <div class="manual-toggle">
+      <button class="manual-toggle-btn" id="toggle-manual">⌨ Check URL khác</button>
+    </div>
+    <div class="manual-area" id="manual-area">
+      <input type="text" class="url-inp" id="url-inp" placeholder="Dán link vào đây..." />
+      <button class="check-btn" id="check-btn">Go</button>
+    </div>
+  </div>
+
+  <!-- ── Email Panel ── -->
+  <div class="panel" id="panel-email">
+    <div class="email-status">
+      <div class="email-server-row">
+        <div class="email-server-dot" id="email-dot"></div>
+        <span id="email-server-txt">Đang kiểm tra server email...</span>
+      </div>
+      <div class="email-hint">Banner kết quả hiển thị trực tiếp trên Gmail / Outlook khi bạn mở email.</div>
+    </div>
+    <div style="padding:0 12px 4px;font-size:10px;color:#484848;text-transform:uppercase;letter-spacing:0.06em">Lịch sử email đã quét</div>
+    <div class="hist-list" id="email-hist-list">
+      <div class="empty-history">Chưa có email nào được quét</div>
+    </div>
+    <button class="hist-clear" id="email-clear">Xóa lịch sử</button>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="config-mini">
+      <div class="status-dot" id="status-dot2" style="width:5px;height:5px"></div>
+      <input class="config-inp-mini" id="api-url" value="http://localhost:8000" title="URL API (blur để lưu)" />
+    </div>
+    <div class="footer-txt">VAMDC v2.0</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

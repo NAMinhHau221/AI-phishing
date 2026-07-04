@@ -1,0 +1,432 @@
+{
+  "date": "2026-04-30",
+  "generated_at": "2026-04-30T03:42:07.843090+00:00",
+  "build_seconds": 20.1,
+  "phishing": {
+    "count": 50,
+    "target": 50,
+    "sources": [
+      "openphish",
+      "phishtank"
+    ],
+    "items": [
+      {
+        "url": "https://process.invoice-ads-agency.com/",
+        "probability": 0.9686,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://www.dpdlocazt.top/com",
+        "probability": 0.93,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ipfs.io/ipfs/bafybeigcj3ipbugaijwsba2tlo6pqz2xynbjmw2d2wydyiligyfrwlvwoa/intgr.html/",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://birttmertlogin.webflow.io/",
+        "probability": 0.942,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://htt.standard.us-east-1.oortstorages.com/ines.cvn",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://vt7z6wl9khw8.peludinhos-damel.com/",
+        "probability": 0.9925,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://comms.peludinhos-damel.com/",
+        "probability": 0.9848,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://ipfs.io/ipfs/bafkreieauap35wdiqmeb4p6xcht77lrebjrr2wcrx4eq7e7fe6cc23p7du?eta=galor@b818454e59d3b6386c9881d9c500dad2d5bf.com",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://supportmediaportal.com/mail/?_r=298GNI",
+        "probability": 0.9166,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://white-charlotte-56.tiiny.site/",
+        "probability": 0.9801,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://kalpana-chavhan.github.io/netflix-clone/",
+        "probability": 0.9948,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://dpd.norlami.cfd/com/",
+        "probability": 0.9534,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://digest.peludinhos-damel.com/",
+        "probability": 0.9846,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://blast.nelsonappraisals.com/",
+        "probability": 0.9768,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://allegrolokalnie.9197082.cfd/oferta/simson-s51-brak-przegladu-zarejestrowany/01531",
+        "probability": 0.9921,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://f.digitalmaillane.com/igit/4/eftffb7Jj8c1c9q1hbJu2sJ8ydg8rbJrmgJcd5Jo1JhJa",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://hekation.netlify.app/?lang=de",
+        "probability": 0.9656,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://portal.nelsonappraisals.com/",
+        "probability": 0.9766,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.mytax-organizer220938a9-d153-4e62-ae5f-5dbfcc4a6287.ccc-food.com/",
+        "probability": 0.9972,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://beneficiosocablue.netlify.app/",
+        "probability": 0.9837,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://apple114f41a952c24ba9b27973dd84b97604.qduxz.cn/APPLEe332b41a71894b8e86cc5e7b5152b639/",
+        "probability": 0.9952,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.dpdlocakp.top/com/",
+        "probability": 0.93,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://dm.nelsonappraisals.com/",
+        "probability": 0.9701,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://siddharth-1404.github.io/clone-amazon-in-1st/",
+        "probability": 0.9969,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://member269.agency-collab-invite.com/",
+        "probability": 0.9609,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://communications.peludinhos-damel.com/",
+        "probability": 0.9958,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://rukahawy.cyon.site/music/ar",
+        "probability": 0.9381,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ptgzp-tqgx-3c7z.c-n5omq9dc.workers.dev/lp/OGeaCAoaKSU",
+        "probability": 0.9958,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://roserayhaanbyrotanadubai.spahotel.guru/",
+        "probability": 0.9704,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://js.peludinhos-damel.com/",
+        "probability": 0.9811,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://protection.standard.us-east-1.oortstorages.com/address.cvz",
+        "probability": 0.9972,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://tcaconnect.ac-page.com/toronto-construction-association-inc/",
+        "probability": 0.9908,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://mytax-organizer4f1de474-b879-4385-b7ec-e6fdc076e4e2.ccc-food.com/",
+        "probability": 0.9972,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://gifts-vip.help/",
+        "probability": 0.9263,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ez77vluc8m.wpdns.site/folt/old/?id=475247fb542dfbb2381f1b1da1d3abdc467b10546fa408e29739a5b8437ed4c0",
+        "probability": 0.9953,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://arigifavour-stack.github.io/f2/",
+        "probability": 0.9867,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://qa.peludinhos-damel.com/",
+        "probability": 0.9811,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://support11.agency-partner-central.com/",
+        "probability": 0.9936,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://trustwalletsupport.dev/",
+        "probability": 0.6416,
+        "confidence": "TRUNG BÌNH",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.dpdlocaku.shop/com/",
+        "probability": 0.9133,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://32.23.32.nelsonappraisals.com/",
+        "probability": 0.9852,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ipfs.io/ipfs/bafkreigg5h2epg4kwxyetrqnuxl5f5w57yfmh2aavdjhtgmjbytyav623y",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://www.airbnb-project.vercel.app/",
+        "probability": 0.967,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://bra-livel0-p0ntos.dns.navy/B85546/7788554877441118/mobile/index.php?hash=58010870169f0e1ae4%C3%A2%E2%82%AC%C2%A6",
+        "probability": 0.995,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://connect.peludinhos-damel.com/",
+        "probability": 0.9874,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "http://pub-873fc6a3edb941c6a17f50911dfca518.r2.dev/dbm.html",
+        "probability": 0.9976,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://imap.hyundainorthedsa.com/",
+        "probability": 0.9107,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://verified.invoice-ads-agency.com/",
+        "probability": 0.9723,
+        "confidence": "RẤT CAO",
+        "source": "ensemble_ai",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://roblox.com.ge/users/2934999669/profile",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      },
+      {
+        "url": "https://ipfs.io/ipfs/bafybeifpbvynzu47saynevxoshq43ctegqyd47vxke2nasbxckmcweuqly",
+        "probability": 0.99,
+        "confidence": "RẤT CAO",
+        "source": "filter",
+        "verified_by_model": true
+      }
+    ]
+  },
+  "legit": {
+    "count": 10,
+    "target": 10,
+    "source": "tranco_top1m",
+    "items": [
+      {
+        "url": "https://ntp.msn.com",
+        "domain": "ntp.msn.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://b1sync.zemanta.com",
+        "domain": "b1sync.zemanta.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://secure.adnxs.com",
+        "domain": "secure.adnxs.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://demdex.net",
+        "domain": "demdex.net",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://grammarly.com",
+        "domain": "grammarly.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://iris.microsoft.com",
+        "domain": "iris.microsoft.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://sp.gov.br",
+        "domain": "sp.gov.br",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://api.ipify.org",
+        "domain": "api.ipify.org",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://theepochtimes.com",
+        "domain": "theepochtimes.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      },
+      {
+        "url": "https://id5-sync.com",
+        "domain": "id5-sync.com",
+        "source": "tranco_majestic_umbrella",
+        "note": "Top-ranked safe domain (Tranco/Majestic/Umbrella)"
+      }
+    ]
+  }
+}

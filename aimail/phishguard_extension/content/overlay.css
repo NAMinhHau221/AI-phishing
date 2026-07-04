@@ -1,0 +1,86 @@
+#phishguard-banner,
+#phishguard-banner-ol {
+  font-family: "Google Sans", Roboto, "Segoe UI", Arial, sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  z-index: 9999 !important;
+  margin: 6px 0 4px !important;
+}
+
+#phishguard-banner *,
+#phishguard-banner-ol * {
+  box-sizing: border-box !important;
+  line-height: 1.4 !important;
+  font-family: inherit !important;
+}
+
+@keyframes phishguard-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.phishguard-low {
+  border-color: #86efac !important;
+  background: #f0fdf4 !important;
+}
+.phishguard-medium {
+  border-color: #fcd34d !important;
+  background: #fffbeb !important;
+}
+.phishguard-high {
+  border-color: #fca5a5 !important;
+  background: #fef2f2 !important;
+}
+
+.phishguard-tag {
+  display: inline-block !important;
+  border-radius: 4px !important;
+  padding: 1px 7px !important;
+  margin: 1px 3px 1px 0 !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+}
+
+.phishguard-close {
+  position: absolute !important;
+  top: 8px !important;
+  right: 8px !important;
+  background: none !important;
+  border: none !important;
+  cursor: pointer !important;
+  color: #9ca3af !important;
+  font-size: 16px !important;
+  line-height: 1 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  transition: color 0.15s !important;
+}
+.phishguard-close:hover {
+  color: #6b7280 !important;
+}
+
+.phishguard-bar-track {
+  flex: 1 !important;
+  height: 4px !important;
+  background: #e5e7eb !important;
+  border-radius: 99px !important;
+  overflow: hidden !important;
+}
+.phishguard-bar-fill {
+  height: 100% !important;
+  border-radius: 99px !important;
+  transition: width 0.4s ease !important;
+}
+
+.phishguard-spinner {
+  display: inline-block !important;
+  width: 12px !important;
+  height: 12px !important;
+  border: 2px solid #bfdbfe !important;
+  border-top-color: #3b82f6 !important;
+  border-radius: 50% !important;
+  animation: phishguard-spin 0.7s linear infinite !important;
+  vertical-align: middle !important;
+  margin-right: 6px !important;
+}

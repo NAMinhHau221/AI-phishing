@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Lobby</title>
+    <link rel="stylesheet" href="css/lobby.css">
+</head>
+
+<body>
+
+    <div class="lobby-container">
+
+        <h1>🎮 Scam Quiz Lobby</h1>
+
+        <div class="room-box">
+            <h2 id="roomId"></h2>
+        </div>
+
+        <h2 class="waiting-text">Waiting Players...</h2>
+
+        <!-- Player cards -->
+        <div class="players-container" id="players"></div>
+
+        <!-- Start button -->
+        <button id="startBtn" class="start-btn" onclick="startGame()">
+            🚀 Start Game
+        </button>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/lobby.js"></script>
+</body>
+
+</html>
